@@ -21,6 +21,8 @@ Install these Feature Sets:
 - **ContentRepository** `composer require sjs/neos-mcp-feature-set-cr` [📦 Packagist](https://packagist.org/packages/sjs/neos-mcp-feature-set-cr)
 - **Resources** `composer require sjs/neos-mcp-feature-set-resources` [📦 Packagist](https://packagist.org/packages/sjs/neos-mcp-feature-set-resources)
 
+To install the above packages and all dependencies from `main` branch, use: `composer require sjs/neos-mcp-feature-set-neos:dev-main sjs/neos-mcp-feature-set-cr:dev-main sjs/neos-mcp-feature-set-resources:dev-main sjs/neos-mcp:dev-main sjs/flow-mcp:dev-main`
+
 For Testing:
 
 - **Test** `composer require sjs/neos-mcp-feature-set-test` [📦 Packagist](https://packagist.org/packages/sjs/neos-mcp-feature-set-test)
